@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carlos Zorrilla — Desarrollador Frontend</title>
+  <meta name="description" content="Portafolio de Carlos Zorrilla, desarrollador frontend junior en Venezuela. Interfaces con React, Next.js y TypeScript: accesibles, rápidas y cuidadas al detalle.">
+  <meta name="author" content="Carlos Alejandro Zorrilla Figuera">
+  <meta name="theme-color" content="#0a0a0b">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Carlos Zorrilla — Desarrollador Frontend">
+  <meta property="og:description" content="Interfaces que se sienten simples. Sistemas complejos, resueltos con criterio. React, Next.js y TypeScript.">
+  <meta property="og:url" content="https://aleja-devyp.github.io/">
+  <meta property="og:image" content="https://aleja-devyp.github.io/assets/img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0b'/%3E%3Ctext x='32' y='43' font-family='monospace' font-size='28' font-weight='700' fill='%23c8ff3d' text-anchor='middle'%3ECZ%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Carlos Alejandro Zorrilla Figuera",
+    "alternateName": "Carlos Zorrilla",
+    "jobTitle": "Desarrollador Frontend",
+    "url": "https://aleja-devyp.github.io/",
+    "sameAs": ["https://github.com/Aleja-DevYP"],
+    "address": { "@type": "PostalAddress", "addressCountry": "VE" },
+    "knowsAbout": ["React", "Next.js", "TypeScript", "Tailwind CSS", "Python", "FastAPI", "PostgreSQL", "MongoDB"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Carlos Zorrilla, inicio">
+        <span class="brand-mark">CZ</span>
+        <span class="brand-text">
+          <strong>Carlos Zorrilla</strong>
+          <small data-i18n="brand.role">Desarrollador Frontend</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="#work" data-i18n="nav.work">Trabajo</a>
+        <a href="#about" data-i18n="nav.about">Sobre mí</a>
+        <a href="#stack" data-i18n="nav.stack">Stack</a>
+        <a href="#contact" data-i18n="nav.contact">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button type="button" data-lang="es" class="is-active" aria-pressed="true">ES</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn-sm btn-outline" href="https://github.com/Aleja-DevYP" target="_blank" rel="noopener">
+          GitHub <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.status">Disponible para trabajar · Venezuela</span>
+          </p>
+
+          <h1 class="hero-title">
+            <span data-i18n="hero.line1">Interfaces que se sienten</span>
+            <em data-i18n="hero.line2">simples.</em>
+          </h1>
+
+          <p class="hero-sub" data-i18n="hero.line3">Sistemas complejos, resueltos con criterio.</p>
+
+          <p class="lede" data-i18n="hero.lede">
+            Soy Carlos Zorrilla, desarrollador frontend junior. Construyo productos con React,
+            Next.js y TypeScript cuidando lo que casi nadie nota: jerarquía, estados,
+            accesibilidad y velocidad.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#work">
+              <span data-i18n="hero.cta1">Ver proyectos</span>
+              <span class="btn-arrow" aria-hidden="true">↓</span>
+            </a>
+            <a class="btn btn-ghost" href="#contact">
+              <span data-i18n="hero.cta2">Hablemos</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <ul class="hero-facts">
+            <li><strong>04</strong><span data-i18n="hero.fact1">proyectos destacados</span></li>
+            <li><strong>01</strong><span data-i18n="hero.fact2">sistema en producción</span></li>
+            <li><strong>ES/EN</strong><span data-i18n="hero.fact3">UI y documentación</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="orbit orbit-a"></div>
+          <div class="orbit orbit-b"></div>
+
+          <div class="editor">
+            <div class="editor-bar">
+              <span class="editor-dots"><i></i><i></i><i></i></span>
+              <span class="editor-file">hero.tsx</span>
+              <span class="editor-live"><i></i> live</span>
+            </div>
+            <pre class="code"><code><span class="c-key">export default function</span> <span class="c-fn">Hero</span>() {
+  <span class="c-key">const</span> [ready, setReady] = <span class="c-fn">useState</span>(<span class="c-bool">false</span>)
+
+  <span class="c-key">return</span> (
+    &lt;<span class="c-tag">section</span> <span class="c-attr">className</span>=<span class="c-str">"hero"</span>&gt;
+      &lt;<span class="c-tag">h1</span>&gt;Interfaces que se sienten simples.&lt;/<span class="c-tag">h1</span>&gt;
+      &lt;<span class="c-tag">Stack</span>&gt;React · Next · TS&lt;/<span class="c-tag">Stack</span>&gt;
+    &lt;/<span class="c-tag">section</span>&gt;
+  )
+}</code></pre>
+            <div class="editor-foot">
+              <span>TypeScript</span>
+              <span>UTF-8</span>
+              <span>Ln 9, Col 2</span>
+            </div>
+          </div>
+
+          <div class="float-card float-a">
+            <span class="float-dot"></span>
+            <span>open to work</span>
+          </div>
+
+          <div class="float-card float-b">
+            <strong>0</strong>
+            <span>dependencias<br>en este sitio</span>
+          </div>
+
+          <div class="float-card float-c">
+            <span class="avatar-mini"><img src="assets/img/avatar.png" alt="" width="40" height="40" loading="lazy"></span>
+            <span>Venezuela<br><b>GMT−4</b></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>React</span><i>✦</i><span>Next.js</span><i>✦</i><span>TypeScript</span><i>✦</i>
+          <span>Tailwind</span><i>✦</i><span>Python</span><i>✦</i><span>FastAPI</span><i>✦</i>
+          <span>PostgreSQL</span><i>✦</i><span>MongoDB</span><i>✦</i><span>Git</span><i>✦</i>
+          <span>React</span><i>✦</i><span>Next.js</span><i>✦</i><span>TypeScript</span><i>✦</i>
+          <span>Tailwind</span><i>✦</i><span>Python</span><i>✦</i><span>FastAPI</span><i>✦</i>
+          <span>PostgreSQL</span><i>✦</i><span>MongoDB</span><i>✦</i><span>Git</span><i>✦</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section work" id="work">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-index"><span>01</span> / <span data-i18n="work.label">Trabajo</span></p>
+          <h2 data-i18n="work.title">Trabajo seleccionado</h2>
+          <p class="section-intro" data-i18n="work.intro">
+            Cuatro proyectos donde el diseño y el código tienen que sostener lo mismo:
+            claridad. Cada uno con su contexto, su stack y lo que resolví.
+          </p>
+        </header>
+
+        <div class="projects">
+
+          <!-- 01 MINERA -->
+          <article class="project reveal">
+            <div class="project-media">
+              <div class="browser">
+                <div class="browser-bar">
+                  <span class="browser-dots"><i></i><i></i><i></i></span>
+                  <span class="browser-url">minera-los-caballos-inventario.vercel.app</span>
+                </div>
+                <div class="browser-shot">
+                  <img src="assets/img/minera-dashboard.webp" alt="Dashboard del sistema de inventario de Minera Los Caballos con KPIs y gráficos" width="1440" height="900" loading="lazy">
+                </div>
+              </div>
+              <p class="media-caption"><span data-i18n="p1.caption">Dashboard · datos reales del entorno de demostración</span></p>
+            </div>
+
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-num">01</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3>Minera Los Caballos</h3>
+              <p class="project-role" data-i18n="p1.role">Full-stack · Next.js + FastAPI</p>
+              <p class="project-desc" data-i18n="p1.desc">
+                Sistema de control de inventario para operaciones mineras: catálogo, entradas,
+                salidas, vales de almacén, kardex y costeo por Precio Medio Ponderado. Una
+                interfaz oscura, densa en datos y pensada para usarse rápido en faena.
+              </p>
+              <ul class="project-points">
+                <li data-i18n="p1.p1">Dashboard con KPIs, gráficos de consumo y acciones rápidas.</li>
+                <li data-i18n="p1.p2">Modales de entrada y salida con validación y cálculo de costos en vivo.</li>
+                <li data-i18n="p1.p3">Vistas de inventario, personal, proveedores y centros de costo.</li>
+                <li data-i18n="p1.p4">Reportes imprimibles y optimización de consultas N+1 en el backend.</li>
+              </ul>
+              <ul class="tags">
+                <li>Next.js 14</li><li>TypeScript</li><li>Tailwind</li><li>Chart.js</li><li>FastAPI</li><li>PostgreSQL</li>
+              </ul>
+              <div class="project-links">
+                <a class="link-arrow" href="https://github.com/Aleja-DevYP/minera-los-caballos-inventario#cómo-correrlo-en-local" target="_blank" rel="noopener">
+                  <span data-i18n="common.run">Cómo correrlo</span> <span aria-hidden="true">↗</span>
+                </a>
+                <a class="link-arrow" href="https://github.com/Aleja-DevYP/minera-los-caballos-inventario" target="_blank" rel="noopener">
+                  <span data-i18n="common.code">Código</span> <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 GIMA -->
+          <article class="project reveal">
+            <div class="project-media">
+              <div class="browser">
+                <div class="browser-bar">
+                  <span class="browser-dots"><i></i><i></i><i></i></span>
+                  <span class="browser-url">gima · configuración / idiomas</span>
+                </div>
+                <div class="browser-shot">
+                  <img src="assets/img/gima-idiomas.webp" alt="Pantalla de configuración regional del panel GIMA con idioma, fecha y zona horaria" width="1440" height="900" loading="lazy">
+                </div>
+              </div>
+              <p class="media-caption"><span data-i18n="p2.caption">Configuración regional · idioma, fecha, zona horaria y formato de hora</span></p>
+            </div>
+
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-num">02</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3>GIMA</h3>
+              <p class="project-role" data-i18n="p2.role">Frontend en equipo · activos, mantenimiento e i18n</p>
+              <p class="project-desc" data-i18n="p2.desc">
+                Panel administrativo para gestionar activos y órdenes de mantenimiento. Mi
+                trabajo se centró en las vistas de activos y mantenimiento, la configuración
+                regional y los componentes reutilizables que sostienen el resto del panel.
+              </p>
+              <ul class="project-points">
+                <li data-i18n="p2.p1">Vistas de activos y mantenimiento con tablas, filtros y estados.</li>
+                <li data-i18n="p2.p2">Configuración de idioma, formato de fecha, zona horaria y hora 12/24 h.</li>
+                <li data-i18n="p2.p3">Sidebar responsive con colapso, overlay móvil y navegación por teclado.</li>
+                <li data-i18n="p2.p4">Componentes reutilizables: menús, modales, badges y layouts.</li>
+              </ul>
+              <ul class="tags">
+                <li>Next.js</li><li>TypeScript</li><li>Tailwind</li><li>react-icons</li>
+              </ul>
+              <div class="project-links">
+                <a class="link-arrow" href="https://github.com/Aleja-DevYP/gima-project" target="_blank" rel="noopener">
+                  <span data-i18n="common.code">Código</span> <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 STUDYMATE -->
+          <article class="project reveal">
+            <div class="project-media">
+              <div class="browser">
+                <div class="browser-bar">
+                  <span class="browser-dots"><i></i><i></i><i></i></span>
+                  <span class="browser-url">studymate · chat académico</span>
+                </div>
+                <div class="browser-shot">
+                  <img src="assets/img/studymate.webp" alt="Interfaz de chat de StudyMate AI con sidebar de materias y respuesta con referencias" width="1440" height="900" loading="lazy">
+                </div>
+              </div>
+              <p class="media-caption"><span data-i18n="p3.caption">Interfaz de estudio · conversación con referencias numeradas</span></p>
+            </div>
+
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-num">03</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3>StudyMate AI</h3>
+              <p class="project-role" data-i18n="p3.role">Componentes y estilos · equipo</p>
+              <p class="project-desc" data-i18n="p3.desc">
+                Interfaz de estudio que responde preguntas sobre tus apuntes y cita la fuente.
+                Sidebar de materias, conversación con referencias numeradas, bloques de código
+                y un input tipo command bar.
+              </p>
+              <ul class="project-points">
+                <li data-i18n="p3.p1">Sistema visual completo: tipografía, color, espaciado y estados.</li>
+                <li data-i18n="p3.p2">Burbujas de chat, citas y bloques de código con resaltado.</li>
+                <li data-i18n="p3.p3">Layout de tres zonas: navegación, conversación y composer.</li>
+                <li data-i18n="p3.p4">Componentes responsive y accesibles construidos con Tailwind.</li>
+              </ul>
+              <ul class="tags">
+                <li>Next.js</li><li>TypeScript</li><li>Tailwind</li><li>lucide-react</li>
+              </ul>
+              <div class="project-links">
+                <a class="link-arrow" href="https://github.com/Aleja-DevYP/Notebooklm-Tendencias" target="_blank" rel="noopener">
+                  <span data-i18n="common.code">Código</span> <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 GLOBALMARKET -->
+          <article class="project reveal">
+            <div class="project-media">
+              <div class="browser">
+                <div class="browser-bar">
+                  <span class="browser-dots"><i></i><i></i><i></i></span>
+                  <span class="browser-url">mongodb · GlobalMarket Analytics</span>
+                </div>
+                <div class="browser-shot">
+                  <img src="assets/img/globalmarket.webp" alt="Portada del proyecto GlobalMarket con el pipeline de agregación de ventas por categoría y mes" width="1440" height="900" loading="lazy">
+                </div>
+              </div>
+              <p class="media-caption"><span data-i18n="p4.caption">Aggregation pipeline · ventas por categoría y mes</span></p>
+            </div>
+
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-num">04</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h3>GlobalMarket</h3>
+              <p class="project-role" data-i18n="p4.role">Dashboard y documentación · equipo</p>
+              <p class="project-desc" data-i18n="p4.desc">
+                Migración de un catálogo de e-commerce a MongoDB Atlas. Modelo por referencias,
+                validación con JSON Schema, aggregations para ventas por categoría y un
+                dashboard en MongoDB Charts.
+              </p>
+              <ul class="project-points">
+                <li data-i18n="p4.p1">Pipeline de ventas por categoría y mes con $lookup, $group y $sort.</li>
+                <li data-i18n="p4.p2">Segmentación por rangos de precio con $bucket.</li>
+                <li data-i18n="p4.p3">Búsqueda difusa con Atlas Search y maxEdits: 2.</li>
+                <li data-i18n="p4.p4">Índices compuestos y dashboard de tres visualizaciones.</li>
+              </ul>
+              <ul class="tags">
+                <li>MongoDB Atlas</li><li>Aggregation</li><li>Atlas Search</li><li>Charts</li>
+              </ul>
+              <div class="project-links">
+                <a class="link-arrow" href="https://github.com/Aleja-DevYP/GlobalMarket" target="_blank" rel="noopener">
+                  <span data-i18n="common.code">Código</span> <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- LAB -->
+        <article class="lab reveal">
+          <div class="lab-copy">
+            <p class="section-index"><span>05</span> / <span data-i18n="lab.label">Laboratorio</span></p>
+            <h3 data-i18n="lab.title">Validador formal de Diagramas T</h3>
+            <p class="lab-role" data-i18n="lab.role">Líder de equipo · Python</p>
+            <p class="lab-desc" data-i18n="lab.desc">
+              Implementación en Python del validador de acoplamiento para Diagramas T
+              (Earley y Sturgis, 1970): reglas de ejecución, cascada de compiladores e
+              interpretación. Sin dependencias externas y con cinco casos de prueba.
+            </p>
+            <ul class="tags">
+              <li>Python</li><li>Compiladores</li><li>Testing</li><li>Liderazgo</li>
+            </ul>
+            <a class="link-arrow" href="https://github.com/Aleja-DevYP/Zero-Warnings" target="_blank" rel="noopener">
+              <span data-i18n="common.code">Código</span> <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <div class="lab-code" aria-hidden="true">
+            <div class="lab-code-bar"><span>validador_diagramas_t.py</span><span>python 3.12</span></div>
+            <pre><code><span class="c-key">def</span> <span class="c-fn">validar_cadena_diagrama_t</span>(
+    programa_entrada: <span class="c-tag">Programa</span>,
+    compiladores: <span class="c-tag">List</span>[<span class="c-tag">CompiladorT</span>],
+    maquina: <span class="c-tag">Maquina</span>,
+    pila_interpretes: <span class="c-tag">Optional</span>[<span class="c-tag">List</span>[<span class="c-tag">Interprete</span>]] = <span class="c-bool">None</span>
+) -&gt; <span class="c-tag">ResultadoValidacion</span>:
+    <span class="c-str">"""Reglas 1-4: ejecución, fuente, salida y cascada."""</span></code></pre>
+            <div class="lab-code-foot"><span>5/5 casos</span><span>sin dependencias</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <p class="section-index"><span>02</span> / <span data-i18n="about.label">Sobre mí</span></p>
+          <h2 data-i18n-html="about.title">Pienso la pantalla,<br>pero también lo que hay detrás.</h2>
+          <p data-i18n="about.p1">
+            Soy estudiante de Ingeniería en Informática en la UNEG y desarrollador frontend.
+            Me gusta el momento en que un requisito difuso se convierte en una pantalla que
+            la gente entiende sin explicaciones.
+          </p>
+          <p data-i18n="about.p2">
+            Trabajo con React y Next.js, pero también he tocado el backend lo suficiente para
+            saber qué cuesta cada decisión de interfaz: consultas, estados de carga, errores y
+            datos que no llegan. Eso me hace mejor frontend.
+          </p>
+          <p class="about-now" data-i18n="about.now">
+            Ahora busco mi primera oportunidad formal como desarrollador frontend, en Venezuela
+            o en remoto.
+          </p>
+          <a class="link-arrow" href="https://github.com/Aleja-DevYP" target="_blank" rel="noopener">
+            <span data-i18n="about.link">Ver mi GitHub</span> <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <ol class="principles reveal">
+          <li>
+            <span class="principle-num">01</span>
+            <div>
+              <h3 data-i18n="about.k1">Entender antes de escribir</h3>
+              <p data-i18n="about.k1d">Quién usa esto, en qué contexto y qué tiene que lograr en los primeros diez segundos.</p>
+            </div>
+          </li>
+          <li>
+            <span class="principle-num">02</span>
+            <div>
+              <h3 data-i18n="about.k2">Diseñar con el contenido</h3>
+              <p data-i18n="about.k2d">La jerarquía sale de los datos, no de un mockup bonito. Si el estado vacío no se entiende, la pantalla no está terminada.</p>
+            </div>
+          </li>
+          <li>
+            <span class="principle-num">03</span>
+            <div>
+              <h3 data-i18n="about.k3">Cuidar los detalles</h3>
+              <p data-i18n="about.k3d">Foco visible, contraste, estados de carga, textos que caben y teclado. Lo aburrido es lo que hace que se sienta bien.</p>
+            </div>
+          </li>
+          <li>
+            <span class="principle-num">04</span>
+            <div>
+              <h3 data-i18n="about.k4">Medir y aprender</h3>
+              <p data-i18n="about.k4d">Comparo, mido y corrijo. Un portafolio también es eso: iterar en público.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section class="section stack" id="stack">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-index"><span>03</span> / <span data-i18n="stack.label">Stack</span></p>
+          <h2 data-i18n="stack.title">Con qué trabajo</h2>
+          <p class="section-intro" data-i18n="stack.intro">
+            Herramientas que uso para llevar una idea desde el wireframe hasta producción.
+          </p>
+        </header>
+
+        <div class="stack-grid reveal">
+          <div class="stack-col">
+            <h3 data-i18n="stack.frontend">Frontend</h3>
+            <ul>
+              <li>React</li><li>Next.js</li><li>TypeScript</li><li>JavaScript</li>
+              <li>Tailwind CSS</li><li>HTML / CSS</li>
+            </ul>
+          </div>
+          <div class="stack-col">
+            <h3 data-i18n="stack.backend">Backend</h3>
+            <ul>
+              <li>Python</li><li>FastAPI</li><li>Node.js</li><li>REST APIs</li><li>JWT</li>
+            </ul>
+          </div>
+          <div class="stack-col">
+            <h3 data-i18n="stack.data">Datos</h3>
+            <ul>
+              <li>PostgreSQL</li><li>MongoDB</li><li>SQL</li><li>Aggregation</li>
+            </ul>
+          </div>
+          <div class="stack-col">
+            <h3 data-i18n="stack.tools">Herramientas</h3>
+            <ul>
+              <li>Git</li><li>GitHub</li><li>Vercel</li><li>Render</li><li>Figma</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="stack-note reveal">
+          <p data-i18n="stack.note">
+            Este portafolio está hecho a mano con HTML, CSS y JavaScript. Sin frameworks,
+            sin build y sin dependencias: carga rápido y se puede leer completo.
+          </p>
+          <a class="link-arrow" href="https://github.com/Aleja-DevYP/aleja-devyp.github.io" target="_blank" rel="noopener">
+            <span data-i18n="stack.link">Ver el código de este sitio</span> <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="contact-glow" aria-hidden="true"></div>
+      <div class="container contact-inner reveal">
+        <p class="section-index"><span>04</span> / <span data-i18n="contact.label">Contacto</span></p>
+        <h2 data-i18n="contact.title">¿Construimos algo?</h2>
+        <p class="contact-desc" data-i18n="contact.desc">
+          Estoy buscando mi primera oportunidad como desarrollador frontend. Si tienes una
+          vacante junior, un proyecto o simplemente quieres ver código, escríbeme por GitHub.
+        </p>
+        <div class="contact-actions">
+          <a class="btn btn-primary btn-lg" href="https://github.com/Aleja-DevYP" target="_blank" rel="noopener">
+            <span data-i18n="contact.cta">Escríbeme por GitHub</span>
+            <span class="btn-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <p class="contact-note" data-i18n="contact.note">Respondo en español e inglés · Venezuela (GMT−4)</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark brand-mark-sm">CZ</span>
+        <div>
+          <strong>Carlos Zorrilla</strong>
+          <p data-i18n="footer.role">Desarrollador frontend · Venezuela</p>
+        </div>
+      </div>
+      <p class="footer-note" data-i18n="footer.note">Diseñado y construido a mano. HTML, CSS y JavaScript.</p>
+      <p class="footer-copy">© <span id="year">2026</span> Carlos Zorrilla</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
