@@ -32,7 +32,7 @@
       "work.label": "Trabajo",
       "work.title": "Trabajo seleccionado",
       "work.intro":
-        "Cinco proyectos donde el diseño y el código tienen que sostener lo mismo: claridad. Cada uno con su contexto, su stack y lo que resolví.",
+        "Cuatro proyectos donde el diseño y el código tienen que sostener lo mismo: claridad. Cada uno con su contexto, su stack y lo que resolví.",
       "common.demo": "Ver demo",
       "common.code": "Código",
       "common.run": "Cómo correrlo",
@@ -69,14 +69,6 @@
       "p3.p3": "Layout de tres zonas: navegación, conversación y composer.",
       "p3.p4": "Componentes responsive y accesibles construidos con Tailwind.",
       "p3.caption": "Interfaz de estudio · conversación con referencias numeradas",
-      "p4.role": "Dashboard y documentación · equipo",
-      "p4.desc":
-        "Migración de un catálogo de e-commerce a MongoDB Atlas. Modelo por referencias, validación con JSON Schema, aggregations para ventas por categoría y un dashboard en MongoDB Charts.",
-      "p4.p1": "Pipeline de ventas por categoría y mes con $lookup, $group y $sort.",
-      "p4.p2": "Segmentación por rangos de precio con $bucket.",
-      "p4.p3": "Búsqueda difusa con Atlas Search y maxEdits: 2.",
-      "p4.p4": "Índices compuestos y dashboard de tres visualizaciones.",
-      "p4.caption": "Aggregation pipeline · ventas por categoría y mes",
       "about.label": "Sobre mí",
       "about.title": "Pienso la pantalla,<br>pero también lo que hay detrás.",
       "about.p1":
@@ -141,7 +133,7 @@
       "work.label": "Work",
       "work.title": "Selected work",
       "work.intro":
-        "Five projects where design and code have to hold the same thing: clarity. Each with its context, its stack and what I solved.",
+        "Four projects where design and code have to hold the same thing: clarity. Each with its context, its stack and what I solved.",
       "common.demo": "View demo",
       "common.code": "Code",
       "common.run": "How to run it",
@@ -178,14 +170,6 @@
       "p3.p3": "Three-zone layout: navigation, conversation and composer.",
       "p3.p4": "Responsive, accessible components built with Tailwind.",
       "p3.caption": "Study interface · conversation with numbered references",
-      "p4.role": "Dashboard and documentation · team",
-      "p4.desc":
-        "Migration of an e-commerce catalog to MongoDB Atlas. Reference-based model, JSON Schema validation, aggregations for sales by category and a dashboard in MongoDB Charts.",
-      "p4.p1": "Sales-by-category-and-month pipeline with $lookup, $group and $sort.",
-      "p4.p2": "Price-range segmentation with $bucket.",
-      "p4.p3": "Fuzzy search with Atlas Search and maxEdits: 2.",
-      "p4.p4": "Compound indexes and a three-visualization dashboard.",
-      "p4.caption": "Aggregation pipeline · sales by category and month",
       "about.label": "About",
       "about.title": "I think about the screen,<br>but also what's behind it.",
       "about.p1":
