@@ -28,7 +28,7 @@ python -m http.server 8080
 | Proyecto | Qué es | Mi rol |
 | --- | --- | --- |
 | [Minera Los Caballos](https://github.com/Aleja-DevYP/minera-los-caballos-inventario) | Control de inventario para operaciones mineras (Next.js + FastAPI) | Todo el sistema |
+| FarmaHumana | E-commerce de farmacia con áreas de cliente, administración, despacho y analítica (Next.js + FastAPI) | Líder de desarrollo frontend |
 | [GIMA](https://github.com/Aleja-DevYP/gima-project) | Panel de activos y mantenimiento (Next.js + TypeScript) | Frontend en equipo: activos, mantenimiento, configuración regional y componentes reutilizables |
 | [Notebooklm Tendencias](https://github.com/Aleja-DevYP/Notebooklm-Tendencias) | Interfaz de estudio con referencias citadas (Next.js + Tailwind) | Componentes y estilos, en equipo |
 | [GlobalMarket](https://github.com/Aleja-DevYP/GlobalMarket) | Catálogo e-commerce migrado a MongoDB Atlas | Dashboard y documentación, en equipo |
-| [Zero-Warnings](https://github.com/Aleja-DevYP/Zero-Warnings) | Validador formal de Diagramas T (Python) | Líder de equipo y validador |

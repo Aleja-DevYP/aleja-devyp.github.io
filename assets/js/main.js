@@ -27,15 +27,16 @@
       "hero.cta1": "Ver proyectos",
       "hero.cta2": "Hablemos",
       "hero.fact1": "proyectos destacados",
-      "hero.fact2": "sistema en producción",
+      "hero.fact2": "sistema full-stack",
       "hero.fact3": "UI y documentación",
       "work.label": "Trabajo",
       "work.title": "Trabajo seleccionado",
       "work.intro":
-        "Cuatro proyectos donde el diseño y el código tienen que sostener lo mismo: claridad. Cada uno con su contexto, su stack y lo que resolví.",
+        "Cinco proyectos donde el diseño y el código tienen que sostener lo mismo: claridad. Cada uno con su contexto, su stack y lo que resolví.",
       "common.demo": "Ver demo",
       "common.code": "Código",
       "common.run": "Cómo correrlo",
+      "common.private": "Repositorio privado del equipo",
       "p1.role": "Full-stack · Next.js + FastAPI",
       "p1.desc":
         "Sistema de control de inventario para operaciones mineras: catálogo, entradas, salidas, vales de almacén, kardex y costeo por Precio Medio Ponderado. Una interfaz oscura, densa en datos y pensada para usarse rápido en faena.",
@@ -44,6 +45,14 @@
       "p1.p3": "Vistas de inventario, personal, proveedores y centros de costo.",
       "p1.p4": "Reportes imprimibles y optimización de consultas N+1 en el backend.",
       "p1.caption": "Dashboard · datos de demostración",
+      "farma.role": "Líder de desarrollo frontend · Next.js + TypeScript",
+      "farma.desc":
+        "E-commerce de farmacia con cuatro áreas: cliente, administración, despacho y analítica. Lideré el frontend: integré las vistas de carrito, favoritos y perfil sobre una sola capa de API, unifiqué historial de pedidos y direcciones, y marqué los criterios de calidad del equipo.",
+      "farma.p1": "Cliente HTTP tipado de 290 líneas que unifica catálogo, carrito, pedidos y perfil.",
+      "farma.p2": "Historial de pedidos y direcciones con tarjeta y detalle reutilizables.",
+      "farma.p3": "Liderazgo frontend: revisión de PRs, ramas por funcionalidad y convenciones de commits.",
+      "farma.p4": "Calidad automatizada con ESLint, Prettier, Husky, SonarCloud y Storybook.",
+      "farma.caption": "Historial de pedidos · estados, filtros y detalle reutilizable",
       "p2.role": "Frontend en equipo · activos, mantenimiento e i18n",
       "p2.desc":
         "Panel administrativo para gestionar activos y órdenes de mantenimiento. Mi trabajo se centró en las vistas de activos y mantenimiento, la configuración regional y los componentes reutilizables que sostienen el resto del panel.",
@@ -68,11 +77,6 @@
       "p4.p3": "Búsqueda difusa con Atlas Search y maxEdits: 2.",
       "p4.p4": "Índices compuestos y dashboard de tres visualizaciones.",
       "p4.caption": "Aggregation pipeline · ventas por categoría y mes",
-      "lab.label": "Laboratorio",
-      "lab.title": "Validador formal de Diagramas T",
-      "lab.role": "Líder de equipo · Python",
-      "lab.desc":
-        "Implementación en Python del validador de acoplamiento para Diagramas T (Earley y Sturgis, 1970): reglas de ejecución, cascada de compiladores e interpretación. Sin dependencias externas y con cinco casos de prueba.",
       "about.label": "Sobre mí",
       "about.title": "Pienso la pantalla,<br>pero también lo que hay detrás.",
       "about.p1":
@@ -132,15 +136,16 @@
       "hero.cta1": "See projects",
       "hero.cta2": "Let's talk",
       "hero.fact1": "featured projects",
-      "hero.fact2": "system in production",
+      "hero.fact2": "full-stack system",
       "hero.fact3": "UI and documentation",
       "work.label": "Work",
       "work.title": "Selected work",
       "work.intro":
-        "Four projects where design and code have to hold the same thing: clarity. Each with its context, its stack and what I solved.",
+        "Five projects where design and code have to hold the same thing: clarity. Each with its context, its stack and what I solved.",
       "common.demo": "View demo",
       "common.code": "Code",
       "common.run": "How to run it",
+      "common.private": "Private team repository",
       "p1.role": "Full-stack · Next.js + FastAPI",
       "p1.desc":
         "Inventory control system for mining operations: catalog, inbound and outbound stock, warehouse vouchers, kardex and weighted-average costing. A dark, data-dense interface built to be used fast on site.",
@@ -149,6 +154,14 @@
       "p1.p3": "Inventory, personnel, supplier and cost-center views.",
       "p1.p4": "Printable reports and N+1 query optimization on the backend.",
       "p1.caption": "Dashboard · demo data",
+      "farma.role": "Frontend development lead · Next.js + TypeScript",
+      "farma.desc":
+        "Pharmacy e-commerce with four areas: customer, admin, dispatch and analytics. I led the frontend: I integrated the cart, favourites and profile views on a single API layer, unified order history and addresses, and set the team's quality bar.",
+      "farma.p1": "A 290-line typed HTTP client unifying catalog, cart, orders and profile.",
+      "farma.p2": "Order history and addresses with reusable card and detail components.",
+      "farma.p3": "Frontend leadership: PR review, feature branches and commit conventions.",
+      "farma.p4": "Automated quality with ESLint, Prettier, Husky, SonarCloud and Storybook.",
+      "farma.caption": "Order history · statuses, filters and reusable detail panel",
       "p2.role": "Frontend, team · assets, maintenance and i18n",
       "p2.desc":
         "Admin panel to manage assets and maintenance orders. My work focused on the asset and maintenance views, regional settings and the reusable components that hold the rest of the panel together.",
@@ -173,11 +186,6 @@
       "p4.p3": "Fuzzy search with Atlas Search and maxEdits: 2.",
       "p4.p4": "Compound indexes and a three-visualization dashboard.",
       "p4.caption": "Aggregation pipeline · sales by category and month",
-      "lab.label": "Lab",
-      "lab.title": "Formal T-Diagram validator",
-      "lab.role": "Team lead · Python",
-      "lab.desc":
-        "Python implementation of the coupling validator for T-diagrams (Earley & Sturgis, 1970): execution rules, compiler cascades and interpretation. No external dependencies and five test cases.",
       "about.label": "About",
       "about.title": "I think about the screen,<br>but also what's behind it.",
       "about.p1":
