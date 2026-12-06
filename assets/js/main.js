@@ -254,12 +254,11 @@
     var meta = document.querySelector('meta[name="description"]');
     if (meta && dict["meta.description"]) meta.setAttribute("content", dict["meta.description"]);
 
-    var cvLink = document.getElementById("cvLink");
-    if (cvLink) {
+    document.querySelectorAll("[data-cv-link]").forEach(function (link) {
       var file = "assets/cv/CV-Carlos-Zorrilla-" + lang.toUpperCase() + ".pdf";
-      cvLink.setAttribute("href", file);
-      cvLink.setAttribute("download", "CV-Carlos-Zorrilla-" + lang.toUpperCase() + ".pdf");
-    }
+      link.setAttribute("href", file);
+      link.setAttribute("download", "CV-Carlos-Zorrilla-" + lang.toUpperCase() + ".pdf");
+    });
 
     try {
       localStorage.setItem(STORAGE_KEY, lang);

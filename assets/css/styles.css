@@ -250,6 +250,19 @@ button {
   transform: scaleX(1);
 }
 
+.nav a.nav-cv {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.nav a.nav-cv::after {
+  background: var(--accent);
+}
+
+.nav a.nav-cv:hover {
+  color: var(--accent);
+}
+
 .header-actions {
   display: flex;
   align-items: center;
