@@ -26,6 +26,7 @@
         "Soy Carlos Zorrilla, desarrollador frontend junior. Construyo productos con React, Next.js y TypeScript cuidando lo que casi nadie nota: jerarquía, estados, accesibilidad y velocidad.",
       "hero.cta1": "Ver proyectos",
       "hero.cta2": "Hablemos",
+      "hero.cta3": "Descargar CV",
       "hero.fact1": "proyectos destacados",
       "hero.fact2": "sistema full-stack",
       "hero.fact3": "UI y documentación",
@@ -127,6 +128,7 @@
         "I'm Carlos Zorrilla, a junior frontend developer. I build products with React, Next.js and TypeScript, caring about what most people never notice: hierarchy, states, accessibility and speed.",
       "hero.cta1": "See projects",
       "hero.cta2": "Let's talk",
+      "hero.cta3": "Download CV",
       "hero.fact1": "featured projects",
       "hero.fact2": "full-stack system",
       "hero.fact3": "UI and documentation",
@@ -251,6 +253,13 @@
 
     var meta = document.querySelector('meta[name="description"]');
     if (meta && dict["meta.description"]) meta.setAttribute("content", dict["meta.description"]);
+
+    var cvLink = document.getElementById("cvLink");
+    if (cvLink) {
+      var file = "assets/cv/CV-Carlos-Zorrilla-" + lang.toUpperCase() + ".pdf";
+      cvLink.setAttribute("href", file);
+      cvLink.setAttribute("download", "CV-Carlos-Zorrilla-" + lang.toUpperCase() + ".pdf");
+    }
 
     try {
       localStorage.setItem(STORAGE_KEY, lang);
